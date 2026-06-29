@@ -24,3 +24,131 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  background: linear-gradient(180deg,rgba(34,211,238,.22),rgba(168,85,247,.15));
+  border: 1px solid rgba(34,211,238,.25);
+  color: #f8fafc;
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 30px rgba(34,211,238,.15);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.05);
+  color: #e2e8f0;
+  font-weight: 700;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(34,211,238,.08);
+  border-color: rgba(34,211,238,.25);
+}
+
+.ghost-link {
+  color: #7dd3fc;
+  transition: color .2s ease;
+}
+
+.ghost-link:hover {
+  color: #cffafe;
+}
+
+.form-input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(15,23,42,.85);
+  color: #f8fafc;
+  padding: 0.85rem 1rem;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.form-input:focus {
+  border-color: rgba(34,211,238,.4);
+  box-shadow: 0 0 0 4px rgba(34,211,238,.12);
+}
+
+.oauth-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(15,23,42,.9);
+  color: #f8fafc;
+  font-weight: 700;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease, background .2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.oauth-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg,rgba(34,211,238,.16),rgba(168,85,247,.16),transparent 60%);
+  opacity: 0;
+  transform: translateX(-40%);
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.oauth-btn:hover {
+  border-color: rgba(34,211,238,.35);
+  box-shadow: 0 0 30px rgba(34,211,238,.14);
+  transform: translateY(-1px);
+}
+
+.oauth-btn:hover::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.oauth-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.glass-panel {
+  border-radius: 2rem;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(15,23,42,.7);
+  box-shadow: 0 20px 80px rgba(0,0,0,.25);
+  backdrop-filter: blur(24px);
+}
